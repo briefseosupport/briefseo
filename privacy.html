@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — BriefSEO Chrome Extension</title>
+  <link rel="icon" type="image/png" href="icon128.png">
+  <style>
+    
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --card: #ffffff;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --light-muted: #94a3b8;
+  --accent: #2563eb;
+  --sky: #38bdf8;
+  --emerald: #10b981;
+  --border: #e2e8f0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: #f8fafc;
+  line-height: 1.6;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+/* Navbar */
+.nav {
+  background: var(--bg);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px 0;
+}
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 18px;
+  text-decoration: none;
+}
+.brand:hover { text-decoration: none; }
+.brand img { width: 32px; height: 32px; border-radius: 7px; }
+.nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; }
+.nav-links a { color: #cbd5e1; font-weight: 500; }
+.nav-links a:hover { color: #ffffff; text-decoration: none; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: transform 0.12s ease, opacity 0.15s ease;
+  text-decoration: none !important;
+}
+.btn:hover { opacity: 0.94; transform: translateY(-1px); }
+.btn-primary { background: var(--accent); color: #ffffff; }
+.btn-emerald { background: var(--emerald); color: #022c22; }
+.btn-outline {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 0;
+  margin-top: 64px;
+  background: #ffffff;
+  color: var(--muted);
+  font-size: 13px;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-links { display: flex; gap: 18px; }
+
+    .doc-wrap {
+      max-width: 760px;
+      margin: 44px auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 40px 44px;
+      box-shadow: 0 2px 14px rgba(15, 23, 42, 0.04);
+    }
+    .doc-wrap h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .doc-wrap h2 { font-size: 17px; font-weight: 700; margin: 24px 0 8px; color: var(--ink); }
+    .doc-wrap p, .doc-wrap li { font-size: 14.5px; color: #334155; margin-bottom: 10px; }
+    .doc-wrap ul { padding-left: 20px; margin-bottom: 12px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    @media (max-width: 600px) {
+      .doc-wrap { padding: 26px 20px; margin: 20px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="icon128.png" alt="BriefSEO logo">
+        <span>BriefSEO</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">&larr; Back to Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-wrap">
+      <h1>Privacy Policy for BriefSEO</h1>
+      <p class="updated">Last updated: December 23, 2026</p>
+
+      <p>BriefSEO ("the Extension") is designed to operate <strong>100% locally</strong> inside your Google Chrome browser. We respect your privacy and built BriefSEO so that your browsing activity and audited webpage data remain strictly on your own device.</p>
+
+      <h2>1. Data Collection &amp; Transmission</h2>
+      <p>BriefSEO does <strong>not</strong> collect, transmit, store remotely, sell, or share any personal data, browsing history, IP addresses, analytics, or audited webpage content with external servers or third parties.</p>
+      <p>All on-page SEO analysis runs locally on the currently active browser tab solely when you explicitly click the BriefSEO toolbar icon.</p>
+
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><code>activeTab</code>: Used only when you click the BriefSEO icon to read SEO elements (meta tags, headings, images, links, schema, and local load timing) on the currently open webpage.</li>
+        <li><code>scripting</code>: Used to execute the local audit script (<code>content/auditor.js</code>) on the active tab on demand.</li>
+        <li><code>storage</code>: Used exclusively with <code>chrome.storage.local</code> to keep data on your device (see Section 3).</li>
+      </ul>
+
+      <h2>3. Local Storage on Your Device</h2>
+      <p>BriefSEO uses Chrome's built-in <code>chrome.storage.local</code> API strictly to:</p>
+      <ul>
+        <li>Temporarily pass the most recent page audit results to the local printable report page (<code>report.html</code>).</li>
+        <li>Save your optional branding customizations (agency name, contact details, accent color, uploaded logo) and Pro activation status locally in your browser.</li>
+      </ul>
+      <p>You can clear this locally stored data at any time by removing the extension or clearing extension storage in Chrome.</p>
+
+      <h2>4. External Links</h2>
+      <p>If you voluntarily click the "Reserve $19 Early Bird Pro" button inside the report sidebar or upgrade modal, a new tab opens our optional waitlist form hosted on Tally (<code>tally.so</code>). Submitting your email on Tally is completely optional and is governed by Tally's Privacy Policy.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy or BriefSEO, please contact us at: <strong>YOUR_SUPPORT_EMAIL@gmail.com</strong></p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 BriefSEO Chrome Extension</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="https://tally.so/r/Nq08eG" target="_blank" rel="noopener">Early Bird Pro</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
